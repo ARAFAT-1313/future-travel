@@ -1,0 +1,177 @@
+
+
+/* `sm` applies to x-small devices (portrait phones, less than 576px)*/
+@media (max-width: 576px) {  }
+
+/* `md` applies to small devices (landscape phones, less than 768px)*/
+@media (max-width: 768px) {  
+        
+.logo {
+        text-align: center;
+        padding-bottom: 15px;
+      }
+      .contacts p {
+        text-align: center;
+      }
+      .fusion_traveler__buttom h2 {
+        font-size: 50px;
+      }
+      .fusion_traveler__buttom p {
+        font-size: 18px;
+      }
+      .fusion_traveler__buttom a {
+        padding: 5px;
+        font-size: 15px;
+      }
+      .fusion_traveler__buttom{
+      padding-top: 192px;
+      padding-bottom: 220px;
+      }
+      
+     .welcome_to_fusion {
+        padding-top: 52px;
+        padding-bottom: 0px;
+      }
+      .welcome_to_fusion__top h2 {
+        font-size: 34px;
+        padding-bottom: 20px;
+      }
+      .welcome_to_fusion__top p {
+        font-size: 16px;
+      }
+      .welcome_to_fusion__buttom__facility {
+        text-align: center;
+        padding-top: 35px;
+      }
+      .welcome_to_fusion__buttom__facility p {
+        font-size: 17px;
+        margin: 0 auto;
+      }
+      
+      .find_your_destination_top h2 {
+        font-size: 35px;
+      }
+      .find_your_destination_top p {
+        font-size: 18px;
+        padding-bottom: 29px;
+      }
+      .find_your_destination_search_icon {
+        font-size: 15px;
+        padding-top: -16px;
+      }
+      
+.letest_news_from_blog_top {
+}
+.letest_news_from_blog {
+  padding-top: 35px;
+}
+.letest_news_from_blog_top h2 {
+  font-size: 35px;
+}
+p {
+}
+.letest_news_from_blog_top p {
+  font-size: 20px;
+  padding-top: 20px;
+}
+.letest_news_from_blog_bottom_left_img {
+  padding-top: 0px;
+}
+.letest_news_from_blog_bottom_left_img_content img {
+  padding: ;
+  margin: o auto;
+  width: 100%;
+}
+.lnfb_content h4 {
+  font-size: 23px;
+}
+.lnfb_content p {
+  font-size: 17px;
+  width: 103%;
+}
+.lnfb_center_top_image img {
+  width: 100%;
+  padding-left: -25px;
+  margin: 0 auto;
+}
+.letest_news_from_blog_bottom_centere {
+  margin-left: 0;
+  margin-right: 0;
+  padding-top: 42px;
+}
+.lnfb_center_bottom {
+  padding-top: 20px;
+  padding-bottom: 45px;
+}
+.lnfb_btn_area button {
+  padding: 10px;
+  font-size: 15px;
+}
+.lnfb_btn_area {
+  padding-top: 0px;
+}
+.letest_news_from_blog_bottom {
+  margin-bottom: 87px;
+}
+
+.testimopnial_top {
+  padding-top: 100px;
+}
+.testimopnial_top h2 {
+  font-size: 35px;
+}
+.testimopnial_top p {
+  font-size: 20px;
+}
+.left-side {
+  font-size: 38px;
+  top: -53;
+}
+.testimonial {
+  margin-bottom: 108px;
+}
+.discount {
+  padding-top: -19px;
+  margin-top: 44px;
+}
+.discount_left {
+}
+.discount_left h2 {
+  padding-top: 50px;
+  font-size: 26px;
+  text-align: center;
+}
+.discount_right {
+  padding-top: 24px;
+  text-align: center;
+  padding-bottom: 20px;
+}
+.discount_right button {
+  font-size: 12px;
+  padding: 5px 20px;
+}
+
+.copyright_widget_top__follow-us {
+  text-align: ;
+  text-align: left;
+}
+.copyright_widget_top__follow-us h3 {
+  padding-left: 30px;
+}
+.navbar-nav.me-auto.mb-2.mb-lg-0 {
+	margin-left: -47px;
+}
+.fa-solid.fa-bars {
+	color: #fff;
+	border: none;
+}
+ }
+
+/* `lg` applies to medium devices (tablets, less than 992px)*/
+@media (max-width: 992px) {  }
+
+/* `xl` applies to large devices (desktops, less than 1200px)*/
+@media (max-width: 1200px) { }
+
+/* `xxl` applies to x-large devices (large desktops, less than 1400px)*/
+@media (max-width: 1400px) {  }
